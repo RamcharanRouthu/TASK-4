@@ -1,0 +1,6 @@
+order_id,name,product_name,quantity
+1001,Alice,Laptop,1
+1001,Alice,Phone,2
+1002,Bob,Tablet,1
+1003,Alice,Laptop,1
+1004,Charlie,Phone,3
